@@ -1,0 +1,17 @@
+# ambiente virtual
+venv/
+.venv/
+
+# cache do python
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# fotos do experimento E1 (pessoas reais, nao subir)
+fotos_e1/
+
+# arquivos do sistema
+.DS_Store
+Thumbs.db
